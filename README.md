@@ -1,8 +1,7 @@
 # Local-First: Human-Centered Routing Between Local and Frontier Language Models
 
 **Author:** Kaleb Flowers  
-**Course:** CS567 
-**Institution:** Colorado State University  
+**Course:** CS567
 **Semester:** Fall 2026
 
 ## Project Overview

@@ -13,8 +13,5 @@ data/raw/
 archive/
 Local-First-references/
 
-# Separate paper repository
-local-first-paper/
-
 # Canvas submission
 /readme.txt

@@ -1,1 +1,20 @@
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Operating system files
 .DS_Store
+
+# Private research data
+data/raw/
+
+# Course materials
+archive/
+Local-First-references/
+
+# Separate paper repository
+local-first-paper/
+
+# Canvas submission
+/readme.txt

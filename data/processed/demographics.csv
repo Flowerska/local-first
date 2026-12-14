@@ -1,0 +1,21 @@
+Variable,Response,Count,Percentage
+Academic standing,Master's student,7,50.0
+Academic standing,Undergraduate student — Senior,5,35.714285714285715
+Academic standing,Undergraduate student — Junior,1,7.142857142857142
+Academic standing,Industry Professional,1,7.142857142857142
+Programming experience,3-4 Years,6,42.857142857142854
+Programming experience,5-10 Years,6,42.857142857142854
+Programming experience,1-2 Years,1,7.142857142857142
+Programming experience,10+ Years,1,7.142857142857142
+Python familiarity,4 - Very familiar,8,57.14285714285714
+Python familiarity,3 - Moderately familiar,3,21.428571428571427
+Python familiarity,2 - Slightly familiar,2,14.285714285714285
+Python familiarity,5 - Extremely familiar,1,7.142857142857142
+Programming proficiency,Advanced: Can independently develop and debug complex programs.,6,42.857142857142854
+Programming proficiency,Intermediate: Comfortable writing programs and debugging common problems.,5,35.714285714285715
+Programming proficiency,Expert: Extensive programming experience and strong proficiency across complex tasks.,3,21.428571428571427
+AI coding assistant usage,Frequently (several times per week),4,28.57142857142857
+AI coding assistant usage,Very frequently (daily or almost daily),3,21.428571428571427
+AI coding assistant usage,Rarely (less than once a month),3,21.428571428571427
+AI coding assistant usage,Occasionally (a few times per month),3,21.428571428571427
+AI coding assistant usage,Never,1,7.142857142857142

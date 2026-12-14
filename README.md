@@ -1,7 +1,7 @@
 # Local-First: Human-Centered Routing Between Local and Frontier Language Models
 
 **Author:** Kaleb Flowers  
-**Course:** CS567 – Human-Centered Spatial AI  
+**Course:** CS567 
 **Institution:** Colorado State University  
 **Semester:** Fall 2026
 
